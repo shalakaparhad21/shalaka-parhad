@@ -1,51 +1,26 @@
-<h1 align="center">Hi 👋, I'm [Shalaka Parhad]</h1>
-<h3 align="center">A Passionate Computer Science Student</h3>
+<h1 align="center">Hi 👋, I'm Shalaka Parhad</h1>
+<h3 align="center">Information Technology Student</h3>
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-- 🎓 Computer Science Student
-- 🌱 Currently learning Data Structures & Algorithms
-- 💻 Interested in Web Development and Open Source
-- 🚀 Working on personal and academic projects
-- 📫 Reach me at: shalakaparhad21@gmail.com
-
----
+* 🎓 B.Tech IT Student at Cummins College of Engineering for Women, Pune
+* 💻 Interested in Software Development
+* 🌱 Currently learning Data Structures & Algorithms
+* 🚀 Exploring Java and Python
+* 📫 Reach me at: **[shalakaparhad21@gmail.com](mailto:shalakaparhad21@gmail.com)**
 
 ### Connect with me
 
-<p align="left">
-<a href="https://linkedin.com/in/your-linkedin-profile" target="blank">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+<a href="https://www.linkedin.com/in/shalaka-parhad-68826a330">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-<a href="https://instagram.com/your-instagram" target="blank">
-<img src="https://skillicons.dev/icons?i=instagram" />
-</a>
-</p>
-
----
 
 ### Languages and Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,html,css,javascript,react,nodejs,mysql,git,github,vscode" />
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,mysql,git,github,vscode" />
 </p>
-
----
 
 ### GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+![Shalaka's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shalakaparhad21\&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
-
-### GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shalaka parhad)
-
----
-
-### Fun Fact
-
-⚡ I enjoy solving coding problems and learning new technologies.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shalakaparhad21\&layout=compact)
