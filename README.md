@@ -19,8 +19,4 @@
   <img src="https://skillicons.dev/icons?i=c,java,python,html,css,mysql,git,github,vscode" />
 </p>
 
-### GitHub Stats
 
-![Shalaka's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shalakaparhad21\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shalakaparhad21\&layout=compact)
